@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zambia School Resource Hub</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#006400">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🇿🇲 Zambia School Resource Hub</h1>
+        <p>Download Books & Past Examination Papers</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Welcome!</h2>
+            <p>
+                Welcome to the Zambia School Resource Hub.
+                Select your grade below to browse and download books and past papers.
+            </p>
+        </section>
+        
+
+        <section class="recent-section">
+            <h2>🆕 Recently Uploaded Resources</h2>
+            <div id="recentResources">
+                <p>Loading recent resources...</p>
+            </div>
+        </section>
+
+        <section class="popular-section">
+            <h2>🔥 Most Downloaded Resources</h2>
+            <div id="popularResources">
+                <p>Loading popular resources...</p>
+            </div>
+        </section>
+
+        <section class="grades">
+
+            <div class="grade-card" onclick="openGrade('Grade 7')">
+                <h3>📘 Grade 7</h3>
+            </div>
+
+            <div class="grade-card" onclick="openGrade('Form 1')">
+                <h3>📗 Form 1</h3>
+            </div>
+
+            <div class="grade-card" onclick="openGrade('Form 2')">
+                <h3>📙 Form 2</h3>
+            </div>
+
+            <div class="grade-card" onclick="openGrade('Form 3')">
+                <h3>📕 Form 3</h3>
+            </div>
+
+            <div class="grade-card" onclick="openGrade('Form 4')">
+                <h3>📘 Form 4</h3>
+            </div>
+
+            <div class="grade-card" onclick="openGrade('Form 5')">
+                <h3>📗 Form 5</h3>
+            </div>
+
+        </section>
+
+        <section class="buttons">
+
+            <button onclick="teacherLogin()">👨🏽‍🏫 Teacher Login</button>
+
+            <button onclick="aboutPage()">ℹ️ About</button>
+
+            <button onclick="window.location.href='favorites.html'">
+                ⭐ My Favorites
+            </button>
+
+            <button onclick="toggleDarkMode()">
+                🌙 Dark Mode
+            </button>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Zambia School Resource Hub</p>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+
+</html>

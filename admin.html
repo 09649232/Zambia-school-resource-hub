@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teacher Dashboard</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🇿🇲 Zambia School Resource Hub</h1>
+        <p>Teacher Dashboard</p>
+    </header>
+
+    <main class="dashboard">
+
+        <!-- Dashboard -->
+        <section class="upload-card">
+
+            <h2>📊 Dashboard</h2>
+
+            <p><strong>Total Resources:</strong> <span id="totalResources">0</span></p>
+            <p><strong>Total Books:</strong> <span id="totalBooks">0</span></p>
+            <p><strong>Total Past Papers:</strong> <span id="totalPastPapers">0</span></p>
+
+            <hr>
+
+            <h3>📚 Resources by Grade</h3>
+
+            <p>Grade 7: <span id="grade7Count">0</span></p>
+            <p>Form 1: <span id="form1Count">0</span></p>
+            <p>Form 2: <span id="form2Count">0</span></p>
+            <p>Form 3: <span id="form3Count">0</span></p>
+            <p>Form 4: <span id="form4Count">0</span></p>
+            <p>Form 5: <span id="form5Count">0</span></p>
+
+            <hr>
+
+            <h3>📖 Resources by Subject</h3>
+
+            <p>Mathematics: <span id="mathCount">0</span></p>
+            <p>English: <span id="englishCount">0</span></p>
+            <p>Science: <span id="scienceCount">0</span></p>
+            <p>Social Studies: <span id="socialCount">0</span></p>
+            <p>Computer Studies: <span id="computerCount">0</span></p>
+
+            <hr>
+
+            <h3>🏆 Top Downloaded Resources</h3>
+
+            <div id="topDownloads">
+                <p>No downloads yet.</p>
+            </div>
+
+        </section>
+
+       
+
+        <!-- Upload Form -->
+        <section class="upload-card">
+
+            <h2>📤 Upload Resource</h2>
+
+            <form id="uploadForm">
+
+                <label>Title</label>
+                <input type="text" id="title" required>
+
+                <label>Subject</label>
+                <select id="subject" required>
+                    <option value="">Select Subject</option>
+                    <option>Mathematics</option>
+                    <option>English</option>
+                    <option>Science</option>
+                    <option>Social Studies</option>
+                    <option>Computer Studies</option>
+                    <option>Biology</option>
+                    <option>Chemistry</option>
+                    <option>Physics</option>
+                    <option>Geography</option>
+                    <option>History</option>
+                    <option>Commerce</option>
+                    <option>Accounting</option>
+                    <option>Agriculture</option>
+                    <option>Civic Education</option>
+                    <option>Religious Education</option>
+                </select>
+
+                <label>Grade</label>
+                <select id="grade" required>
+                    <option value="">Select Grade</option>
+                    <option>Grade 7</option>
+                    <option>Form 1</option>
+                    <option>Form 2</option>
+                    <option>Form 3</option>
+                    <option>Form 4</option>
+                    <option>Form 5</option>
+                </select>
+
+                <label>Type</label>
+                <select id="type" required>
+                    <option value="">Select Type</option>
+                    <option>Book</option>
+                    <option>Past Paper</option>
+                </select>
+
+                <label>Year</label>
+                <input type="number" id="year" required>
+
+                <label>Select PDF</label>
+                <input type="file" id="pdfFile" accept=".pdf" required>
+
+                <button type="submit">Upload Resource</button>
+
+            </form>
+
+        </section>
+
+        <!-- Manage Resources -->
+        <section class="resources">
+
+            <h2>📚 Manage Resources</h2>
+
+            <input type="text" id="adminSearch" placeholder="Search uploaded resources..."
+                onkeyup="searchAdminResources()">
+
+            <br><br>
+
+            <div id="resourceList">
+                <p>No resources uploaded yet.</p>
+            </div>
+
+        </section>
+
+        <button onclick="logout()">Logout</button>
+
+    </main>
+
+    <script src="js/theme.js"></script>
+    <script src="js/storage.js"></script>
+    <script src="js/admin.js"></script>
+
+</body>
+
+</html>

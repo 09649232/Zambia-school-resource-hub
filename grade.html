@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade Resources</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>🇿🇲 Zambia School Resource Hub</h1>
+        <h2 id="gradeTitle">Resources</h2>
+    </header>
+
+    <main>
+
+        <!-- Search Box -->
+
+        <input type="text" id="searchInput" placeholder="Search by title..." onkeyup="searchResources()">
+
+        <br>
+
+        <!-- Subject Filter -->
+
+        <select id="subjectFilter" onchange="filterResources()">
+
+            <option value="All">All Subjects</option>
+            <option>Mathematics</option>
+            <option>English</option>
+            <option>Integrated Science</option>
+            <option>Social Studies</option>
+            <option>Computer Studies</option>
+            <option>Expressive Arts</option>
+            <option>Technology Studies</option>
+            <option>Home Economics</option>
+            <option>Zambian Languages</option>
+
+        </select>
+
+        <br><br>
+
+        <!-- Resource Type Filter -->
+
+        <select id="typeFilter" onchange="filterResources()">
+
+            <option value="All">All Resources</option>
+            <option value="Book">📘 Books</option>
+            <option value="Past Paper">📝 Past Papers</option>
+
+        </select>
+
+        <br><br>
+
+        <div id="resourceList">
+            <p>Loading resources...</p>
+        </div>
+
+        <br>
+
+        <button onclick="window.location.href='index.html'">
+            ⬅ Back Home
+        </button>
+
+    </main>
+
+<div id="previewModal" style="display:none;">
+
+    <h2>📚 Resource Preview</h2>
+
+    <h3 id="previewTitle"></h3>
+
+    <p><strong>Subject:</strong> <span id="previewSubject"></span></p>
+
+    <p><strong>Grade:</strong> <span id="previewGrade"></span></p>
+
+    <p><strong>Type:</strong> <span id="previewType"></span></p>
+
+    <p><strong>Year:</strong> <span id="previewYear"></span></p>
+
+    <p><strong>Downloads:</strong> <span id="previewDownloads"></span></p>
+
+    <button id="previewOpenBtn">📖 Open PDF</button>
+
+    <button onclick="closePreview()">❌ Close</button>
+
+</div>
+
+<script src="js/theme.js"></script>
+<script src="js/app.js"></script>
+<script src="js/grades.js"></script>
+
+</body>
+
+</html>
